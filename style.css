@@ -1,0 +1,92 @@
+/* Body & general styles */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: #f0f0f0;
+}
+
+/* Display input */
+#display {
+    width: 220px;
+    height: 40px;
+    font-size: 20px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons container */
+.buttons {
+    display: inline-block;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Buttons style */
+button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    margin: 3px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #ddd;
+    transform: scale(1.05);
+}
+
+/* Number & operator buttons for future styling */
+button.number {
+    background-color: #eee;
+}
+
+button.operator {
+    background-color: #f7a33c;
+    color: white;
+}
+
+/* History container */
+#history-container {
+    width: 220px;
+    margin: 10px auto;
+    text-align: right;
+}
+
+#history {
+    max-height: 120px;
+    overflow-y: auto;
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 400px) {
+    #display, #history-container {
+        width: 90%;
+    }
+
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    button {
+        width: 22%; /* 4 buttons per row */
+        height: 50px;
+        font-size: 16px;
+        margin: 2px;
+    }
+}
